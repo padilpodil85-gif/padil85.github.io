@@ -17,6 +17,7 @@
             --text-light: #FFFFFF;
         }
 
+        /* Perbaikan dari "- {" menjadi "* {" */
         * {
             margin: 0;
             padding: 0;
@@ -87,12 +88,27 @@
             border-radius: 25px;
             text-decoration: none;
             font-weight: bold;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
             transition: background 0.3s, transform 0.2s;
+            position: relative;
         }
 
         .btn-pesan:hover {
             background-color: #b85a18;
             transform: scale(1.05);
+        }
+
+        /* Badge jumlah item di tombol Pesan Sekarang */
+        .badge-qty {
+            background-color: #25D366;
+            color: white;
+            font-size: 12px;
+            padding: 2px 7px;
+            border-radius: 50%;
+            margin-left: 5px;
+            display: none;
         }
 
         /* Hero Section (Beranda) */
@@ -198,6 +214,9 @@
             overflow: hidden;
             box-shadow: 0 5px 15px rgba(0,0,0,0.05);
             transition: transform 0.3s;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
         }
 
         .menu-item:hover {
@@ -212,6 +231,10 @@
 
         .menu-info {
             padding: 20px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
         }
 
         .menu-info h3 {
@@ -225,6 +248,23 @@
             font-size: 1.2rem;
             margin-top: 10px;
             display: block;
+        }
+
+        .btn-tambah-card {
+            margin-top: 15px;
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: bold;
+            width: 100%;
+            transition: background 0.3s;
+        }
+
+        .btn-tambah-card:hover {
+            background-color: var(--secondary-color);
         }
 
         /* Lokasi Section & Desain Tombol WhatsApp */
@@ -261,6 +301,8 @@
             margin-top: 20px;
             transition: background 0.3s, transform 0.2s;
             box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            border: none;
+            cursor: pointer;
         }
 
         .btn-wa:hover {
@@ -273,6 +315,132 @@
             margin-right: 8px;
             font-size: 1.3rem;
             vertical-align: middle;
+        }
+
+        /* Modal Pemesanan (Pop-up List Menu) */
+        .modal-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.7);
+            z-index: 2000;
+            justify-content: center;
+            align-items: center;
+            padding: 15px;
+        }
+
+        .modal-box {
+            background: #fff;
+            width: 100%;
+            max-width: 500px;
+            border-radius: 15px;
+            padding: 25px;
+            max-height: 90vh;
+            overflow-y: auto;
+            position: relative;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            text-align: left;
+        }
+
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid #F5EBE6;
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+        }
+
+        .modal-header h3 {
+            color: var(--primary-color);
+            font-size: 1.3rem;
+        }
+
+        .close-modal {
+            background: none;
+            border: none;
+            font-size: 1.8rem;
+            cursor: pointer;
+            color: #888;
+            line-height: 1;
+        }
+
+        .close-modal:hover {
+            color: #333;
+        }
+
+        .order-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .order-item-info h4 {
+            font-size: 1rem;
+            color: var(--text-dark);
+        }
+
+        .order-item-info span {
+            font-size: 0.9rem;
+            color: var(--secondary-color);
+            font-weight: bold;
+        }
+
+        .qty-control {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .qty-btn {
+            background: var(--primary-color);
+            color: white;
+            border: none;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            font-weight: bold;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        .qty-btn:hover {
+            background: var(--secondary-color);
+        }
+
+        .form-group {
+            margin-top: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 5px;
+            font-size: 0.9rem;
+        }
+
+        .form-group input, .form-group textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 0.95rem;
+        }
+
+        .total-section {
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 2px dashed #ccc;
+            display: flex;
+            justify-content: space-between;
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: var(--primary-color);
         }
 
         /* Footer */
@@ -288,7 +456,8 @@
         @media (max-width: 768px) {
             nav {
                 flex-direction: column;
-                gap: 15px;
+                gap: 12px;
+                padding: 15px 20px;
             }
             .nav-links {
                 gap: 15px;
@@ -316,7 +485,10 @@
                 <li><a href="#menu">Menu Spesial</a></li>
                 <li><a href="#lokasi">Lokasi</a></li>
             </ul>
-            <a href="#menu" class="btn-pesan">Pesan Sekarang</a>
+            <!-- Tombol Pesan Sekarang di Navigasi -->
+            <button type="button" onclick="bukaModal()" class="btn-pesan">
+                Pesan Sekarang <span id="badgeQty" class="badge-qty">0</span>
+            </button>
         </nav>
     </header>
 
@@ -350,54 +522,84 @@
             <div class="menu-item">
                 <img src="https://images.unsplash.com/photo-1559525839-b184a4d698c7?auto=format&fit=crop&w=500&q=80" alt="Kopi Susu Senja">
                 <div class="menu-info">
-                    <h3>Es Kopi Susu Senja</h3>
-                    <p>Paduan espresso, susu segar, dan gula aren asli yang manisnya pas.</p>
-                    <span class="harga">Rp 25.000</span>
+                    <div>
+                        <h3>Es Kopi Susu Senja</h3>
+                        <p>Paduan espresso, susu segar, dan gula aren asli yang manisnya pas.</p>
+                    </div>
+                    <div>
+                        <span class="harga">Rp 25.000</span>
+                        <button type="button" class="btn-tambah-card" onclick="pilihDariCard(0)">+ Pesan Menu Ini</button>
+                    </div>
                 </div>
             </div>
             <!-- Item 2 -->
             <div class="menu-item">
                 <img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=500&q=80" alt="Caffè Latte">
                 <div class="menu-info">
-                    <h3>Classic Latte Hangat</h3>
-                    <p>Espresso lembut dengan buih susu tebal, cocok untuk sore yang dingin.</p>
-                    <span class="harga">Rp 30.000</span>
+                    <div>
+                        <h3>Classic Latte Hangat</h3>
+                        <p>Espresso lembut dengan buih susu tebal, cocok untuk sore yang dingin.</p>
+                    </div>
+                    <div>
+                        <span class="harga">Rp 30.000</span>
+                        <button type="button" class="btn-tambah-card" onclick="pilihDariCard(1)">+ Pesan Menu Ini</button>
+                    </div>
                 </div>
             </div>
             <!-- Item 3 -->
             <div class="menu-item">
                 <img src="https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?auto=format&fit=crop&w=500&q=80" alt="Americano">
                 <div class="menu-info">
-                    <h3>Senja Americano</h3>
-                    <p>Kopi hitam murni dengan aroma pekat bagi Anda pecinta kopi sejati.</p>
-                    <span class="harga">Rp 20.000</span>
+                    <div>
+                        <h3>Senja Americano</h3>
+                        <p>Kopi hitam murni dengan aroma pekat bagi Anda pecinta kopi sejati.</p>
+                    </div>
+                    <div>
+                        <span class="harga">Rp 20.000</span>
+                        <button type="button" class="btn-tambah-card" onclick="pilihDariCard(2)">+ Pesan Menu Ini</button>
+                    </div>
                 </div>
             </div>
             <!-- Item 4 -->
             <div class="menu-item">
                 <img src="https://images.unsplash.com/photo-1623334044303-241021148842?auto=format&fit=crop&w=500&q=80" alt="Croissant">
                 <div class="menu-info">
-                    <h3>Butter Croissant</h3>
-                    <p>Pastry renyah dan gurih, teman sempurna untuk secangkir kopi Anda.</p>
-                    <span class="harga">Rp 22.000</span>
+                    <div>
+                        <h3>Butter Croissant</h3>
+                        <p>Pastry renyah dan gurih, teman sempurna untuk secangkir kopi Anda.</p>
+                    </div>
+                    <div>
+                        <span class="harga">Rp 22.000</span>
+                        <button type="button" class="btn-tambah-card" onclick="pilihDariCard(3)">+ Pesan Menu Ini</button>
+                    </div>
                 </div>
             </div>
-            <!-- Item 5 (Gambar Matcha Diperbarui sesuai permintaan) -->
+            <!-- Item 5 -->
             <div class="menu-item">
                 <img src="https://images.unsplash.com/photo-1536256263959-770b48d82b0a?auto=format&fit=crop&w=500&q=80" alt="Matcha Latte">
                 <div class="menu-info">
-                    <h3>Matcha Latte</h3>
-                    <p>Perpaduan teh hijau premium dengan susu yang lembut dan manis.</p>
-                    <span class="harga">Rp 28.000</span>
+                    <div>
+                        <h3>Matcha Latte</h3>
+                        <p>Perpaduan teh hijau premium dengan susu yang lembut dan manis.</p>
+                    </div>
+                    <div>
+                        <span class="harga">Rp 28.000</span>
+                        <button type="button" class="btn-tambah-card" onclick="pilihDariCard(4)">+ Pesan Menu Ini</button>
+                    </div>
                 </div>
             </div>
-            <!-- Item 6 (Roti Bakar Cokelat) -->
+            <!-- Item 6 -->
             <div class="menu-item">
-                <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=500&q=80" alt="Roti Bakar Cokelat">
+                <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=500&q=80" alt="Avocado Egg Toast">
                 <div class="menu-info">
-                    <h3>Avocado Egg Toast </h3>
-                    <p>Roti panggang  gandum renyah dengan desain alpukat segar dan toping telur  mata sapi yang gurih.</p>
-                    <span class="harga">Rp 20.000</span>
+                    <div>
+                        <h3>Avocado Egg Toast</h3>
+                        <p>Roti panggang gandum renyah dengan alpukat segar dan toping telur mata sapi yang gurih.</p>
+                    </div>
+                    <div>
+                        <span class="harga">Rp 20.000</span>
+                        <button type="button" class="btn-tambah-card" onclick="pilihDariCard(5)">+ Pesan Menu Ini</button>
+                    </div>
                 </div>
             </div>
         </div>
@@ -415,14 +617,168 @@
             <a href="https://wa.me/6289526737585" target="_blank" class="btn-wa">
                 <i class="fab fa-whatsapp"></i> Hubungi WhatsApp
             </a>
-            
         </div>
     </section>
+
+    <!-- Modal Pop-up List Menu Pemesanan -->
+    <div id="orderModal" class="modal-overlay">
+        <div class="modal-box">
+            <div class="modal-header">
+                <h3>☕ Pilih Menu Pesanan</h3>
+                <button type="button" class="close-modal" onclick="tutupModal()">&times;</button>
+            </div>
+            
+            <!-- Daftar List Menu akan otomatis muncul di sini -->
+            <div id="listMenuModal"></div>
+
+            <!-- Form Nama & Catatan Pembeli -->
+            <div class="form-group">
+                <label for="namaPembeli">Nama Pemesan *</label>
+                <input type="text" id="namaPembeli" placeholder="Masukkan nama Anda...">
+            </div>
+            <div class="form-group">
+                <label for="catatan">Catatan Pesanan (Opsional)</label>
+                <textarea id="catatan" rows="2" placeholder="Contoh: Es sedikit, gula dipisah, atau makan di tempat..."></textarea>
+            </div>
+
+            <!-- Total Harga -->
+            <div class="total-section">
+                <span>Total Bayar:</span>
+                <span id="totalHarga">Rp 0</span>
+            </div>
+
+            <!-- Tombol Kirim ke WhatsApp -->
+            <button type="button" onclick="kirimKeWhatsApp()" class="btn-wa" style="width: 100%; text-align: center;">
+                <i class="fab fa-whatsapp"></i> Pesan via WhatsApp Sekarang
+            </button>
+        </div>
+    </div>
 
     <!-- Footer -->
     <footer>
         <p>&copy; 2024 Kopi Senja. Dibuat dengan cinta dan kopi.</p>
     </footer>
+
+    <!-- JavaScript untuk Fungsi Pemesanan & WhatsApp -->
+    <script>
+        const nomorWA = "6289526737585";
+
+        const daftarMenu = [
+            { nama: "Es Kopi Susu Senja", harga: 25000, qty: 0 },
+            { nama: "Classic Latte Hangat", harga: 30000, qty: 0 },
+            { nama: "Senja Americano", harga: 20000, qty: 0 },
+            { nama: "Butter Croissant", harga: 22000, qty: 0 },
+            { nama: "Matcha Latte", harga: 28000, qty: 0 },
+            { nama: "Avocado Egg Toast", harga: 20000, qty: 0 }
+        ];
+
+        function formatRupiah(angka) {
+            return "Rp " + angka.toLocaleString("id-ID");
+        }
+
+        function updateTampilanModal() {
+            const container = document.getElementById("listMenuModal");
+            const badge = document.getElementById("badgeQty");
+            container.innerHTML = "";
+            
+            let totalHarga = 0;
+            let totalItem = 0;
+
+            daftarMenu.forEach((item, index) => {
+                totalHarga += item.harga * item.qty;
+                totalItem += item.qty;
+
+                container.innerHTML += `
+                    <div class="order-item">
+                        <div class="order-item-info">
+                            <h4>${item.nama}</h4>
+                            <span>${formatRupiah(item.harga)}</span>
+                        </div>
+                        <div class="qty-control">
+                            <button type="button" class="qty-btn" onclick="ubahJumlah(${index}, -1)">-</button>
+                            <span style="min-width: 22px; text-align: center; font-weight: bold;">${item.qty}</span>
+                            <button type="button" class="qty-btn" onclick="ubahJumlah(${index}, 1)">+</button>
+                        </div>
+                    </div>
+                `;
+            });
+
+            document.getElementById("totalHarga").innerText = formatRupiah(totalHarga);
+            
+            if (totalItem > 0) {
+                badge.style.display = "inline-block";
+                badge.innerText = totalItem;
+            } else {
+                badge.style.display = "none";
+            }
+        }
+
+        function ubahJumlah(index, delta) {
+            if (daftarMenu[index].qty + delta >= 0) {
+                daftarMenu[index].qty += delta;
+                updateTampilanModal();
+            }
+        }
+
+        function bukaModal() {
+            updateTampilanModal();
+            document.getElementById("orderModal").style.display = "flex";
+        }
+
+        function tutupModal() {
+            document.getElementById("orderModal").style.display = "none";
+        }
+
+        function pilihDariCard(index) {
+            daftarMenu[index].qty += 1;
+            bukaModal();
+        }
+
+        // Menutup pop-up jika pembeli mengklik area di luar kotak putih
+        window.onclick = function(event) {
+            const modal = document.getElementById("orderModal");
+            if (event.target === modal) {
+                tutupModal();
+            }
+        }
+
+        function kirimKeWhatsApp() {
+            const nama = document.getElementById("namaPembeli").value.trim();
+            const catatan = document.getElementById("catatan").value.trim();
+            const pesanan = daftarMenu.filter(item => item.qty > 0);
+
+            if (pesanan.length === 0) {
+                alert("Silakan pilih minimal 1 menu terlebih dahulu!");
+                return;
+            }
+
+            if (nama === "") {
+                alert("Mohon isi Nama Pemesan terlebih dahulu!");
+                document.getElementById("namaPembeli").focus();
+                return;
+            }
+
+            let teksWA = `Halo *Kopi Senja*, saya mau pesan:\n\n`;
+            let totalBayar = 0;
+
+            pesanan.forEach((item, i) => {
+                const subtotal = item.harga * item.qty;
+                totalBayar += subtotal;
+                teksWA += `${i + 1}. *${item.nama}* (${item.qty}x) = ${formatRupiah(subtotal)}\n`;
+            });
+
+            teksWA += `\n*Total Pembayaran: ${formatRupiah(totalBayar)}*\n`;
+            teksWA += `--------------------------\n`;
+            teksWA += `*Nama:* ${nama}\n`;
+            if (catatan !== "") {
+                teksWA += `*Catatan:* ${catatan}\n`;
+            }
+            teksWA += `\nTerima kasih!`;
+
+            const linkWA = `https://wa.me/${nomorWA}?text=${encodeURIComponent(teksWA)}`;
+            window.open(linkWA, "_blank");
+        }
+    </script>
 
 </body>
 </html>
