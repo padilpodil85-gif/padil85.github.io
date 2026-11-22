@@ -483,7 +483,6 @@
                 <li><a href="#menu">Menu Spesial</a></li>
                 <li><a href="#lokasi">Lokasi</a></li>
             </ul>
-            <!-- Tombol Pesan Sekarang di Navigasi -->
             <button type="button" onclick="bukaModal()" class="btn-pesan">
                 Pesan Sekarang <span id="badgeQty" class="badge-qty">0</span>
             </button>
@@ -558,7 +557,7 @@
                     </div>
                 </div>
             </div>
-            <!-- Item 4 (Menu Baru: Caramel Macchiato) -->
+            <!-- Item 4 -->
             <div class="menu-item">
                 <img src="https://images.unsplash.com/photo-1485808191679-5f86510681a2?auto=format&fit=crop&w=500&q=80" alt="Caramel Macchiato">
                 <div class="menu-info">
@@ -586,9 +585,9 @@
                     </div>
                 </div>
             </div>
-            <!-- Item 6 (Menu Baru: Red Velvet Latte) -->
+            <!-- Item 6 (Red Velvet Latte - Gambar Sudah Diperbaiki) -->
             <div class="menu-item">
-                <img src="https://images.unsplash.com/photo-1614707267537-b85aaf00c4b7?auto=format&fit=crop&w=500&q=80" alt="Red Velvet Latte">
+                <img src="https://images.unsplash.com/photo-1589396575653-c09c794ff6a6?auto=format&fit=crop&w=500&q=80" alt="Red Velvet Latte">
                 <div class="menu-info">
                     <div>
                         <h3>Red Velvet Latte</h3>
@@ -628,7 +627,7 @@
                     </div>
                 </div>
             </div>
-            <!-- Item 9 (Menu Baru: Chocolate Brownies) -->
+            <!-- Item 9 -->
             <div class="menu-item">
                 <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=500&q=80" alt="Chocolate Brownies">
                 <div class="menu-info">
@@ -642,7 +641,7 @@
                     </div>
                 </div>
             </div>
-            <!-- Item 10 (Menu Baru: French Fries) -->
+            <!-- Item 10 -->
             <div class="menu-item">
                 <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=500&q=80" alt="French Fries">
                 <div class="menu-info">
@@ -681,10 +680,8 @@
                 <button type="button" class="close-modal" onclick="tutupModal()">&times;</button>
             </div>
             
-            <!-- Daftar List Menu otomatis muncul di sini -->
             <div id="listMenuModal"></div>
 
-            <!-- Form Nama & Catatan Pembeli -->
             <div class="form-group">
                 <label for="namaPembeli">Nama Pemesan *</label>
                 <input type="text" id="namaPembeli" placeholder="Masukkan nama Anda...">
@@ -694,13 +691,11 @@
                 <textarea id="catatan" rows="2" placeholder="Contoh: Es sedikit, gula dipisah, atau makan di tempat..."></textarea>
             </div>
 
-            <!-- Total Harga -->
             <div class="total-section">
                 <span>Total Bayar:</span>
                 <span id="totalHarga">Rp 0</span>
             </div>
 
-            <!-- Tombol Kirim ke WhatsApp -->
             <button type="button" onclick="kirimKeWhatsApp()" class="btn-wa" style="width: 100%; text-align: center;">
                 <i class="fab fa-whatsapp"></i> Pesan via WhatsApp Sekarang
             </button>
@@ -716,7 +711,6 @@
     <script>
         const nomorWA = "6289526737585";
 
-        // Urutan array daftarMenu harus sama persis dengan urutan kartu di HTML (index 0 sampai 9)
         const daftarMenu = [
             { nama: "Es Kopi Susu Senja", harga: 25000, qty: 0 },
             { nama: "Classic Latte Hangat", harga: 30000, qty: 0 },
