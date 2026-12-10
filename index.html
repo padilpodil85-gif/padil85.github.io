@@ -178,7 +178,7 @@
         }
 
         .tentang-teks {
-            flex: 1.3;
+            flex: 1.4;
         }
 
         .tentang-teks h2 {
@@ -188,15 +188,16 @@
         }
 
         .tentang-gambar {
-            flex: 0.7;
+            flex: 0.6;
             display: flex;
             justify-content: center;
         }
 
+        /* Ukuran Gambar Tentang Kami Diubah Jadi Sedang */
         .tentang-gambar img {
             width: 100%;
-            max-width: 380px;
-            height: 280px;
+            max-width: 280px;
+            height: 210px;
             object-fit: cover;
             border-radius: 15px;
             box-shadow: 0 10px 20px rgba(0,0,0,0.1);
@@ -484,8 +485,8 @@
                 padding: 60px 25px;
             }
             .tentang-gambar img {
-                max-width: 280px;
-                height: 210px;
+                max-width: 220px;
+                height: 170px;
             }
             #beranda h1 {
                 font-size: 2.5rem;
@@ -614,264 +615,4 @@
             <!-- Item 5 -->
             <div class="menu-item">
                 <img src="https://images.unsplash.com/photo-1536256263959-770b48d82b0a?auto=format&fit=crop&w=500&q=80" alt="Matcha Latte">
-                <div class="menu-info">
-                    <div>
-                        <h3>Matcha Latte</h3>
-                        <p>Perpaduan teh hijau premium dengan susu yang lembut dan manis.</p>
-                    </div>
-                    <div>
-                        <span class="harga">Rp 28.000</span>
-                        <button type="button" class="btn-tambah-card" onclick="pilihDariCard(4)">+ Pesan Menu Ini</button>
-                    </div>
-                </div>
-            </div>
-            <!-- Item 6 -->
-            <div class="menu-item">
-                <img src="https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg?auto=compress&cs=tinysrgb&w=500" 
-                     style="filter: hue-rotate(-35deg) saturate(1.9) brightness(1.02);" 
-                     alt="Red Velvet Latte">
-                <div class="menu-info">
-                    <div>
-                        <h3>Red Velvet Latte</h3>
-                        <p>Minuman creamy rasa kue red velvet dengan sentuhan cokelat lembut.</p>
-                    </div>
-                    <div>
-                        <span class="harga">Rp 28.000</span>
-                        <button type="button" class="btn-tambah-card" onclick="pilihDariCard(5)">+ Pesan Menu Ini</button>
-                    </div>
-                </div>
-            </div>
-            <!-- Item 7 -->
-            <div class="menu-item">
-                <img src="https://images.unsplash.com/photo-1623334044303-241021148842?auto=format&fit=crop&w=500&q=80" alt="Butter Croissant">
-                <div class="menu-info">
-                    <div>
-                        <h3>Butter Croissant</h3>
-                        <p>Pastry renyah dan gurih, teman sempurna untuk secangkir kopi Anda.</p>
-                    </div>
-                    <div>
-                        <span class="harga">Rp 22.000</span>
-                        <button type="button" class="btn-tambah-card" onclick="pilihDariCard(6)">+ Pesan Menu Ini</button>
-                    </div>
-                </div>
-            </div>
-            <!-- Item 8 -->
-            <div class="menu-item">
-                <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=500&q=80" alt="Avocado Egg Toast">
-                <div class="menu-info">
-                    <div>
-                        <h3>Avocado Egg Toast</h3>
-                        <p>Roti panggang gandum renyah dengan alpukat segar dan toping telur mata sapi yang gurih.</p>
-                    </div>
-                    <div>
-                        <span class="harga">Rp 20.000</span>
-                        <button type="button" class="btn-tambah-card" onclick="pilihDariCard(7)">+ Pesan Menu Ini</button>
-                    </div>
-                </div>
-            </div>
-            <!-- Item 9 -->
-            <div class="menu-item">
-                <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=500&q=80" alt="Chocolate Brownies">
-                <div class="menu-info">
-                    <div>
-                        <h3>Chocolate Brownies</h3>
-                        <p>Kue cokelat panggang dengan tekstur fudgy dan lumer di dalam.</p>
-                    </div>
-                    <div>
-                        <span class="harga">Rp 24.000</span>
-                        <button type="button" class="btn-tambah-card" onclick="pilihDariCard(8)">+ Pesan Menu Ini</button>
-                    </div>
-                </div>
-            </div>
-            <!-- Item 10 -->
-            <div class="menu-item">
-                <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=500&q=80" alt="French Fries">
-                <div class="menu-info">
-                    <div>
-                        <h3>French Fries</h3>
-                        <p>Kentang goreng renyah disajikan hangat dengan saus sambal dan tomat.</p>
-                    </div>
-                    <div>
-                        <span class="harga">Rp 18.000</span>
-                        <button type="button" class="btn-tambah-card" onclick="pilihDariCard(9)">+ Pesan Menu Ini</button>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Lokasi -->
-    <section id="lokasi">
-        <h2>Temukan Kami</h2>
-        <p>Mari mampir dan nikmati senja bersama kami.</p>
-        <div class="info-lokasi">
-            <h3>📍 Kp Babakan No. 45, Kabupaten Tangerang</h3>
-            <p>Buka Setiap Hari: 15.00 WIB - 22.00 WIB</p>
-            
-            <a href="https://wa.me/6289526737585" target="_blank" class="btn-wa">
-                <i class="fab fa-whatsapp"></i> Hubungi WhatsApp
-            </a>
-        </div>
-    </section>
-
-    <!-- Modal Pop-up List Menu Pemesanan -->
-    <div id="orderModal" class="modal-overlay">
-        <div class="modal-box">
-            <div class="modal-header">
-                <h3>☕ Pilih Menu Pesanan</h3>
-                <button type="button" class="close-modal" onclick="tutupModal()">&times;</button>
-            </div>
-            
-            <div id="listMenuModal"></div>
-
-            <div class="form-group">
-                <label for="namaPembeli">Nama Pemesan *</label>
-                <input type="text" id="namaPembeli" placeholder="Masukkan nama Anda...">
-            </div>
-            <div class="form-group">
-                <label for="catatan">Catatan Pesanan (Opsional)</label>
-                <textarea id="catatan" rows="2" placeholder="Contoh: Es sedikit, gula dipisah, atau makan di tempat..."></textarea>
-            </div>
-
-            <div class="total-section">
-                <span>Total Bayar:</span>
-                <span id="totalHarga">Rp 0</span>
-            </div>
-
-            <button type="button" onclick="kirimKeWhatsApp()" class="btn-wa" style="width: 100%; text-align: center;">
-                <i class="fab fa-whatsapp"></i> Pesan via WhatsApp Sekarang
-            </button>
-        </div>
-    </div>
-
-    <!-- Footer -->
-    <footer>
-        <p>&copy; 2024 Kopi Senja. Dibuat dengan cinta dan kopi.</p>
-    </footer>
-
-    <!-- JavaScript untuk Fungsi Pemesanan & WhatsApp -->
-    <script>
-        const nomorWA = "6289526737585";
-
-        const daftarMenu = [
-            { nama: "Es Kopi Susu Senja", harga: 25000, qty: 0 },
-            { nama: "Classic Latte Hangat", harga: 30000, qty: 0 },
-            { nama: "Senja Americano", harga: 20000, qty: 0 },
-            { nama: "Caramel Macchiato", harga: 32000, qty: 0 },
-            { nama: "Matcha Latte", harga: 28000, qty: 0 },
-            { nama: "Red Velvet Latte", harga: 28000, qty: 0 },
-            { nama: "Butter Croissant", harga: 22000, qty: 0 },
-            { nama: "Avocado Egg Toast", harga: 20000, qty: 0 },
-            { nama: "Chocolate Brownies", harga: 24000, qty: 0 },
-            { nama: "French Fries", harga: 18000, qty: 0 }
-        ];
-
-        function formatRupiah(angka) {
-            return "Rp " + angka.toLocaleString("id-ID");
-        }
-
-        function updateTampilanModal() {
-            const container = document.getElementById("listMenuModal");
-            const badge = document.getElementById("badgeQty");
-            container.innerHTML = "";
-            
-            let totalHarga = 0;
-            let totalItem = 0;
-
-            daftarMenu.forEach((item, index) => {
-                totalHarga += item.harga * item.qty;
-                totalItem += item.qty;
-
-                container.innerHTML += `
-                    <div class="order-item">
-                        <div class="order-item-info">
-                            <h4>${item.nama}</h4>
-                            <span>${formatRupiah(item.harga)}</span>
-                        </div>
-                        <div class="qty-control">
-                            <button type="button" class="qty-btn" onclick="ubahJumlah(${index}, -1)">-</button>
-                            <span style="min-width: 22px; text-align: center; font-weight: bold;">${item.qty}</span>
-                            <button type="button" class="qty-btn" onclick="ubahJumlah(${index}, 1)">+</button>
-                        </div>
-                    </div>
-                `;
-            });
-
-            document.getElementById("totalHarga").innerText = formatRupiah(totalHarga);
-            
-            if (totalItem > 0) {
-                badge.style.display = "inline-block";
-                badge.innerText = totalItem;
-            } else {
-                badge.style.display = "none";
-            }
-        }
-
-        function ubahJumlah(index, delta) {
-            if (daftarMenu[index].qty + delta >= 0) {
-                daftarMenu[index].qty += delta;
-                updateTampilanModal();
-            }
-        }
-
-        function bukaModal() {
-            updateTampilanModal();
-            document.getElementById("orderModal").style.display = "flex";
-        }
-
-        function tutupModal() {
-            document.getElementById("orderModal").style.display = "none";
-        }
-
-        function pilihDariCard(index) {
-            daftarMenu[index].qty += 1;
-            bukaModal();
-        }
-
-        window.onclick = function(event) {
-            const modal = document.getElementById("orderModal");
-            if (event.target === modal) {
-                tutupModal();
-            }
-        }
-
-        function kirimKeWhatsApp() {
-            const nama = document.getElementById("namaPembeli").value.trim();
-            const catatan = document.getElementById("catatan").value.trim();
-            const pesanan = daftarMenu.filter(item => item.qty > 0);
-
-            if (pesanan.length === 0) {
-                alert("Silakan pilih minimal 1 menu terlebih dahulu!");
-                return;
-            }
-
-            if (nama === "") {
-                alert("Mohon isi Nama Pemesan terlebih dahulu!");
-                document.getElementById("namaPembeli").focus();
-                return;
-            }
-
-            let teksWA = `Halo *Kopi Senja*, saya mau pesan:\n\n`;
-            let totalBayar = 0;
-
-            pesanan.forEach((item, i) => {
-                const subtotal = item.harga * item.qty;
-                totalBayar += subtotal;
-                teksWA += `${i + 1}. *${item.nama}* (${item.qty}x) = ${formatRupiah(subtotal)}\n`;
-            });
-
-            teksWA += `\n*Total Pembayaran: ${formatRupiah(totalBayar)}*\n`;
-            teksWA += `--------------------------\n`;
-            teksWA += `*Nama:* ${nama}\n`;
-            if (catatan !== "") {
-                teksWA += `*Catatan:* ${catatan}\n`;
-            }
-            teksWA += `\nTerima kasih!`;
-
-            const linkWA = `https://wa.me/${nomorWA}?text=${encodeURIComponent(teksWA)}`;
-            window.open(linkWA, "_blank");
-        }
-    </script>
-
-</body>
-</html>
+                <div class="menu-info
