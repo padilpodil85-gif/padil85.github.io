@@ -173,11 +173,12 @@
             margin: 0 auto;
             display: flex;
             align-items: center;
-            gap: 50px;
+            justify-content: space-between;
+            gap: 40px;
         }
 
         .tentang-teks {
-            flex: 1;
+            flex: 1.3;
         }
 
         .tentang-teks h2 {
@@ -187,11 +188,16 @@
         }
 
         .tentang-gambar {
-            flex: 1;
+            flex: 0.7;
+            display: flex;
+            justify-content: center;
         }
 
         .tentang-gambar img {
             width: 100%;
+            max-width: 380px;
+            height: 280px;
+            object-fit: cover;
             border-radius: 15px;
             box-shadow: 0 10px 20px rgba(0,0,0,0.1);
         }
@@ -475,6 +481,11 @@
             }
             #tentang {
                 flex-direction: column;
+                padding: 60px 25px;
+            }
+            .tentang-gambar img {
+                max-width: 280px;
+                height: 210px;
             }
             #beranda h1 {
                 font-size: 2.5rem;
@@ -487,7 +498,7 @@
     <!-- Navigasi -->
     <header>
         <nav>
-            <!-- BAGIAN LOGO YANG SUDAH DIPERBARUI -->
+            <!-- BAGIAN LOGO -->
             <a href="#beranda" class="logo">
                 <!-- Logo Bulat Kustom Kopi Senja (SVG) -->
                 <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
@@ -542,7 +553,7 @@
 
     <!-- Menu -->
     <section id="menu">
-        <h2>Menu Favorit Kami</h2>
+        <h2>Menu Spesial Kami</h2>
         <div class="menu-grid">
             <!-- Item 1 -->
             <div class="menu-item">
