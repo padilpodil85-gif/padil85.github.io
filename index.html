@@ -60,7 +60,18 @@
             text-decoration: none;
             display: flex;
             align-items: center;
-            gap: 10px;
+            gap: 12px;
+        }
+
+        /* Pengaturan Ukuran & Bentuk Logo Bulat */
+        .logo img, .logo svg {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid #FDF8F5;
+            background-color: #FDF8F5;
+            flex-shrink: 0;
         }
 
         .nav-links {
@@ -476,7 +487,25 @@
     <!-- Navigasi -->
     <header>
         <nav>
-            <a href="#beranda" class="logo">☕ Kopi Senja</a>
+            <!-- BAGIAN LOGO YANG SUDAH DIPERBARUI -->
+            <a href="#beranda" class="logo">
+                <!-- Logo Bulat Kustom Kopi Senja (SVG) -->
+                <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="50" cy="50" r="48" fill="#FDF8F5"/>
+                    <!-- Matahari Senja -->
+                    <circle cx="50" cy="40" r="20" fill="#D2691E"/>
+                    <!-- Gelombang Senja -->
+                    <path d="M18 46 Q50 38 82 46 L82 54 L18 54 Z" fill="#FDF8F5"/>
+                    <!-- Cangkir Kopi -->
+                    <path d="M28 50 L72 50 L66 72 C65 76 61 78 57 78 L43 78 C39 78 35 76 34 72 Z" fill="#8B4513"/>
+                    <!-- Pegangan Cangkir -->
+                    <path d="M71 54 C80 54 80 68 69 68" fill="none" stroke="#8B4513" stroke-width="5" stroke-linecap="round"/>
+                    <!-- Piring Kecil -->
+                    <rect x="24" y="81" width="52" height="5" rx="2.5" fill="#8B4513"/>
+                </svg>
+                <span>Kopi Senja</span>
+            </a>
+
             <ul class="nav-links">
                 <li><a href="#beranda">Beranda</a></li>
                 <li><a href="#tentang">Tentang Kami</a></li>
@@ -515,7 +544,7 @@
     <section id="menu">
         <h2>Menu Favorit Kami</h2>
         <div class="menu-grid">
-            <!-- Item 1 (Es Kopi Susu Senja - Gambar diperbarui) -->
+            <!-- Item 1 -->
             <div class="menu-item">
                 <img src="https://i.ibb.co.com/bk3RJ6k/IMG-5a60a701-af1d-4a47-bd8d-eeb6aa4cdb93.jpg" alt="Es Kopi Susu Senja">
                 <div class="menu-info">
@@ -585,7 +614,7 @@
                     </div>
                 </div>
             </div>
-            <!-- Item 6 (Red Velvet Latte) -->
+            <!-- Item 6 -->
             <div class="menu-item">
                 <img src="https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg?auto=compress&cs=tinysrgb&w=500" 
                      style="filter: hue-rotate(-35deg) saturate(1.9) brightness(1.02);" 
