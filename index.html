@@ -166,7 +166,7 @@
             color: var(--primary-color);
         }
 
-        /* Tentang Kami Section */
+        /* Tentang Kami Section (Ukuran Gambar Sedang) */
         #tentang {
             padding: 80px 50px;
             max-width: 1200px;
@@ -178,7 +178,7 @@
         }
 
         .tentang-teks {
-            flex: 1.3;
+            flex: 1.4;
         }
 
         .tentang-teks h2 {
@@ -188,18 +188,18 @@
         }
 
         .tentang-gambar {
-            flex: 0.7;
+            flex: 0.6;
             display: flex;
             justify-content: center;
         }
 
         .tentang-gambar img {
             width: 100%;
-            max-width: 380px;
-            height: 280px;
+            max-width: 300px;
+            height: 220px;
             object-fit: cover;
             border-radius: 15px;
-            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            box-shadow: 0 8px 18px rgba(0,0,0,0.1);
         }
 
         /* Menu Section */
@@ -275,11 +275,23 @@
             cursor: pointer;
             font-weight: bold;
             width: 100%;
-            transition: background 0.3s;
+            transition: background 0.3s, transform 0.1s;
         }
 
         .btn-tambah-card:hover {
             background-color: var(--secondary-color);
+        }
+
+        .btn-tambah-card:active {
+            transform: scale(0.97);
+        }
+
+        .btn-tambah-card.sudah-dipilih {
+            background-color: #25D366;
+        }
+
+        .btn-tambah-card.sudah-dipilih:hover {
+            background-color: #128C7E;
         }
 
         /* Lokasi Section & Desain Tombol WhatsApp */
@@ -484,8 +496,8 @@
                 padding: 60px 25px;
             }
             .tentang-gambar img {
-                max-width: 280px;
-                height: 210px;
+                max-width: 240px;
+                height: 180px;
             }
             #beranda h1 {
                 font-size: 2.5rem;
@@ -565,7 +577,7 @@
                     </div>
                     <div>
                         <span class="harga">Rp 25.000</span>
-                        <button type="button" class="btn-tambah-card" onclick="pilihDariCard(0)">+ Pesan Menu Ini</button>
+                        <button type="button" id="btnCard0" class="btn-tambah-card" onclick="pilihDariCard(0)">+ Pesan Menu Ini</button>
                     </div>
                 </div>
             </div>
@@ -579,7 +591,7 @@
                     </div>
                     <div>
                         <span class="harga">Rp 30.000</span>
-                        <button type="button" class="btn-tambah-card" onclick="pilihDariCard(1)">+ Pesan Menu Ini</button>
+                        <button type="button" id="btnCard1" class="btn-tambah-card" onclick="pilihDariCard(1)">+ Pesan Menu Ini</button>
                     </div>
                 </div>
             </div>
@@ -593,7 +605,7 @@
                     </div>
                     <div>
                         <span class="harga">Rp 20.000</span>
-                        <button type="button" class="btn-tambah-card" onclick="pilihDariCard(2)">+ Pesan Menu Ini</button>
+                        <button type="button" id="btnCard2" class="btn-tambah-card" onclick="pilihDariCard(2)">+ Pesan Menu Ini</button>
                     </div>
                 </div>
             </div>
@@ -607,7 +619,7 @@
                     </div>
                     <div>
                         <span class="harga">Rp 32.000</span>
-                        <button type="button" class="btn-tambah-card" onclick="pilihDariCard(3)">+ Pesan Menu Ini</button>
+                        <button type="button" id="btnCard3" class="btn-tambah-card" onclick="pilihDariCard(3)">+ Pesan Menu Ini</button>
                     </div>
                 </div>
             </div>
@@ -621,7 +633,7 @@
                     </div>
                     <div>
                         <span class="harga">Rp 28.000</span>
-                        <button type="button" class="btn-tambah-card" onclick="pilihDariCard(4)">+ Pesan Menu Ini</button>
+                        <button type="button" id="btnCard4" class="btn-tambah-card" onclick="pilihDariCard(4)">+ Pesan Menu Ini</button>
                     </div>
                 </div>
             </div>
@@ -637,7 +649,7 @@
                     </div>
                     <div>
                         <span class="harga">Rp 28.000</span>
-                        <button type="button" class="btn-tambah-card" onclick="pilihDariCard(5)">+ Pesan Menu Ini</button>
+                        <button type="button" id="btnCard5" class="btn-tambah-card" onclick="pilihDariCard(5)">+ Pesan Menu Ini</button>
                     </div>
                 </div>
             </div>
@@ -651,7 +663,7 @@
                     </div>
                     <div>
                         <span class="harga">Rp 22.000</span>
-                        <button type="button" class="btn-tambah-card" onclick="pilihDariCard(6)">+ Pesan Menu Ini</button>
+                        <button type="button" id="btnCard6" class="btn-tambah-card" onclick="pilihDariCard(6)">+ Pesan Menu Ini</button>
                     </div>
                 </div>
             </div>
@@ -665,7 +677,7 @@
                     </div>
                     <div>
                         <span class="harga">Rp 20.000</span>
-                        <button type="button" class="btn-tambah-card" onclick="pilihDariCard(7)">+ Pesan Menu Ini</button>
+                        <button type="button" id="btnCard7" class="btn-tambah-card" onclick="pilihDariCard(7)">+ Pesan Menu Ini</button>
                     </div>
                 </div>
             </div>
@@ -679,7 +691,7 @@
                     </div>
                     <div>
                         <span class="harga">Rp 24.000</span>
-                        <button type="button" class="btn-tambah-card" onclick="pilihDariCard(8)">+ Pesan Menu Ini</button>
+                        <button type="button" id="btnCard8" class="btn-tambah-card" onclick="pilihDariCard(8)">+ Pesan Menu Ini</button>
                     </div>
                 </div>
             </div>
@@ -693,7 +705,7 @@
                     </div>
                     <div>
                         <span class="harga">Rp 18.000</span>
-                        <button type="button" class="btn-tambah-card" onclick="pilihDariCard(9)">+ Pesan Menu Ini</button>
+                        <button type="button" id="btnCard9" class="btn-tambah-card" onclick="pilihDariCard(9)">+ Pesan Menu Ini</button>
                     </div>
                 </div>
             </div>
@@ -782,6 +794,18 @@
                 totalHarga += item.harga * item.qty;
                 totalItem += item.qty;
 
+                // Sinkronkan tampilan tombol pada setiap kartu menu
+                const btnCard = document.getElementById("btnCard" + index);
+                if (btnCard) {
+                    if (item.qty > 0) {
+                        btnCard.classList.add("sudah-dipilih");
+                        btnCard.innerText = `✓ Dalam Keranjang (${item.qty}) - Tambah`;
+                    } else {
+                        btnCard.classList.remove("sudah-dipilih");
+                        btnCard.innerText = "+ Pesan Menu Ini";
+                    }
+                }
+
                 container.innerHTML += `
                     <div class="order-item">
                         <div class="order-item-info">
@@ -825,7 +849,7 @@
 
         function pilihDariCard(index) {
             daftarMenu[index].qty += 1;
-            bukaModal();
+            updateTampilanModal();
         }
 
         window.onclick = function(event) {
